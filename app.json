@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "UrbanizaGO",
+    "slug": "urbanizago",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#1E7A34"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.urbanizago.app"
+    },
+    "android": {
+      "package": "com.urbanizago.app",
+      "config": {
+        "googleMaps": {
+          "apiKey": "SUA_GOOGLE_MAPS_API_KEY_AQUI"
+        }
+      }
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "O UrbanizaGO precisa acessar suas fotos para anexar imagens às ocorrências.",
+          "cameraPermission": "O UrbanizaGO precisa acessar sua câmera para fotografar ocorrências."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "O UrbanizaGO precisa da sua localização para registrar onde a ocorrência aconteceu."
+        }
+      ],
+      "expo-font"
+    ]
+  }
+}
